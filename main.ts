@@ -12,7 +12,8 @@
 //
 // Node standard library only (node:fs, node:path) — runs under Node and
 // Bun alike. Outside the grader's container, MAKEFUN_OUTPUT_DIR stands in
-// for /output:
+// for /output — the c5-peek kitten, mid-yawn with one eye open, hugging its
+// plush mouse in a sunbeam, ships byte-for-byte:
 //   mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 
 import { copyFileSync, mkdirSync } from "node:fs";
